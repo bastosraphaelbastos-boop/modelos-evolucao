@@ -12,6 +12,9 @@ Modelos de texto de evolução clínica para preencher e copiar no prontuário e
 
 ## ⬇️ [Baixar o app](../../releases/latest/download/Modelos-de-Evolucao.zip)
 
+## 📱 Versão Online (celular e tablet)
+Acesse a [Versão Online](https://bastosraphaelbastos-boop.github.io/modelos-evolucao/). Ela não salva dados preenchidos nem modelos próprios. Para uso offline completo e criação de modelos próprios, baixe a versão para Windows acima.
+
 ## Como instalar (uma vez por computador)
 
 1. Clique em **Baixar o app** (acima).
